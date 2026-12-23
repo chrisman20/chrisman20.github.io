@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <rect width="600" height="900" fill="#0A1E3F"/>
+  <text x="300" y="80" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="22" fill="#C9A961" letter-spacing="4">APICUS PARTNERS</text>
+  <line x1="180" y1="100" x2="420" y2="100" stroke="#C9A961" stroke-width="1"/>
+  <line x1="288" y1="160" x2="312" y2="160" stroke="#C9A961" stroke-width="2"/><path d="M 288 160 L 288 175 L 300 185 L 312 175 L 312 160" fill="none" stroke="#C9A961" stroke-width="2"/><path d="M 288 210 L 288 195 L 300 185 L 312 195 L 312 210" fill="none" stroke="#C9A961" stroke-width="2"/><line x1="285" y1="212" x2="315" y2="212" stroke="#C9A961" stroke-width="2"/><line x1="300" y1="185" x2="300" y2="172" stroke="#C9A961" stroke-width="1.5"/><line x1="300" y1="185" x2="308" y2="179" stroke="#C9A961" stroke-width="1.5"/>
+  <line x1="100" y1="260" x2="500" y2="260" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  
+  <text x="300" y="440" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="42" fill="#FFFFFF">EL CÓDIGO</text>
+  <text x="300" y="495" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="42" fill="#C9A961">INMORTAL</text>
+  <line x1="200" y1="545" x2="400" y2="545" stroke="#C9A961" stroke-width="2"/>
+  <text x="300" y="595" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">Longevidad radical y biohacking: cómo retrasar el envejecimiento</text>
+  <text x="300" y="615" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">uniendo la ciencia de la vida con la ciencia del cambio</text>
+  <text x="300" y="700" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#C9A961" font-style="italic"></text>
+  <line x1="100" y1="790" x2="500" y2="790" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="830" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#C9A961">Christian Osvaldo Hillkirk Gane</text>
+  <text x="300" y="855" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#5A6473">apicuspartners.com · 2026</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <rect width="600" height="900" fill="#0A1E3F"/>
+  <text x="300" y="80" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="22" fill="#C9A961" letter-spacing="4">APICUS PARTNERS</text>
+  <line x1="180" y1="100" x2="420" y2="100" stroke="#C9A961" stroke-width="1"/>
+  <polygon points="300,140 320,185 280,185" fill="none" stroke="#C9A961" stroke-width="1.5"/>
+  <polygon points="300,140 312,162 300,157 288,162" fill="#C9A961"/>
+  <line x1="100" y1="250" x2="500" y2="250" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="420" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="44" fill="#FFFFFF">EL LATIDO</text>
+  <text x="300" y="475" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="44" fill="#C9A961">COMÚN</text>
+  <line x1="200" y1="515" x2="400" y2="515" stroke="#C9A961" stroke-width="2"/>
+  <text x="300" y="565" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">Cómo transformar tu pareja con PNL</text>
+  <text x="300" y="585" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">y comunicación no violenta</text>
+  <text x="300" y="680" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#C9A961" font-style="italic">El amor tiene estructura</text>
+  <line x1="100" y1="780" x2="500" y2="780" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="820" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#C9A961">Christian Osvaldo Hillkirk Gane</text>
+  <text x="300" y="845" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#5A6473">apicuspartners.com · 2026</text>
+</svg>

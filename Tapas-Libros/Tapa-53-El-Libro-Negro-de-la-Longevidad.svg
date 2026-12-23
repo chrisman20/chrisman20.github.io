@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <rect width="600" height="900" fill="#0A1E3F"/>
+  <text x="300" y="80" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="22" fill="#C9A961" letter-spacing="4">APICUS PARTNERS</text>
+  <line x1="180" y1="100" x2="420" y2="100" stroke="#C9A961" stroke-width="1"/>
+  <!-- Chispa: el reloj de arena (la sala cerrada del tiempo) -->
+  <path d="M 268 140 L 332 140 L 332 158 C 332 172, 312 182, 305 190 C 312 198, 332 208, 332 222 L 332 240 L 268 240 L 268 222 C 268 208, 288 198, 295 190 C 288 182, 268 172, 268 158 Z" fill="none" stroke="#C9A961" stroke-width="2.5"/>
+  <path d="M 276 224 C 282 212, 292 204, 300 198 C 308 204, 318 212, 324 224 C 314 232, 286 232, 276 224 Z" fill="#C9A961" opacity="0.8"/>
+  <line x1="100" y1="260" x2="500" y2="260" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#C9A961" letter-spacing="5">SERIE NEGRA APICUS</text>
+  <text x="300" y="440" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="38" fill="#FFFFFF">EL LIBRO NEGRO</text>
+  <text x="300" y="500" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="38" fill="#C9A961">DE LA LONGEVIDAD</text>
+  <line x1="200" y1="545" x2="400" y2="545" stroke="#C9A961" stroke-width="2"/>
+  <text x="300" y="592" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">La sala cerrada del tiempo: qué envejece de verdad tus células,</text>
+  <text x="300" y="612" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">cómo se estira la vida sana — y lo que la industria anti-age cobra de más</text>
+  <text x="300" y="700" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#C9A961" font-style="italic">La meta no es sumarle años a tu vida: es restarle enfermedad a tus años</text>
+  <line x1="100" y1="780" x2="500" y2="780" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="820" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#C9A961">Christian Osvaldo Hillkirk Gane</text>
+  <text x="300" y="845" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#5A6473">apicuspartners.com · 2026</text>
+</svg>

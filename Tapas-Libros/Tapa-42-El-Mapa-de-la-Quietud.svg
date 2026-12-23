@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#061510"/>
+      <stop offset="50%" stop-color="#0A1F14"/>
+      <stop offset="100%" stop-color="#0D2818"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#C9A961" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#C9A961" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5D820"/>
+      <stop offset="50%" stop-color="#C9A961"/>
+      <stop offset="100%" stop-color="#8A6E30"/>
+    </linearGradient>
+    <linearGradient id="agua" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C9A961" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C9A961" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#bg)"/>
+  <rect width="600" height="900" fill="url(#glow)"/>
+  <rect x="22" y="22" width="556" height="856" fill="none" stroke="#C9A961" stroke-width="1" opacity="0.4"/>
+
+  <!-- CIELO -->
+  <rect x="22" y="22" width="556" height="400" fill="#061510"/>
+  <!-- luna -->
+  <circle cx="450" cy="100" r="25" fill="none" stroke="#C9A961" stroke-width="1" opacity="0.6"/>
+  <circle cx="450" cy="100" r="40" fill="none" stroke="#C9A961" stroke-width="0.5" opacity="0.3"/>
+  <!-- estrellas tenues -->
+  <g fill="#C9A961" opacity="0.4">
+    <circle cx="120" cy="60" r="1"/><circle cx="200" cy="80" r="0.8"/><circle cx="350" cy="50" r="1"/>
+    <circle cx="500" cy="70" r="0.8"/><circle cx="80" cy="120" r="0.7"/><circle cx="520" cy="130" r="1"/>
+  </g>
+
+  <!-- MONTAÑAS en la niebla -->
+  <path d="M 0 380 L 100 220 L 200 340 L 300 180 L 400 330 L 500 230 L 600 380 L 600 420 L 0 420 Z" fill="#0A1F14" opacity="0.6"/>
+  <path d="M 0 420 L 120 280 L 250 380 L 380 240 L 500 360 L 600 280 L 600 420 L 0 420 Z" fill="#0D2818" opacity="0.8"/>
+
+  <!-- LAGO ESPEJO: reflejo perfecto de las montañas -->
+  <rect x="22" y="420" width="556" height="200" fill="url(#agua)"/>
+  <path d="M 0 420 L 100 220 L 200 340 L 300 180 L 400 330 L 500 230 L 600 380 L 600 440 L 0 440 Z" fill="#C9A961" opacity="0.06" transform="translate(0,440) scale(1,-1) translate(0,-440)"/>
+  <!-- ondulas suaves -->
+  <g stroke="#C9A961" stroke-width="0.8" opacity="0.25">
+    <line x1="100" y1="470" x2="180" y2="470"/>
+    <line x1="220" y1="500" x2="340" y2="500"/>
+    <line x1="140" y1="530" x2="260" y2="530"/>
+    <line x1="280" y1="560" x2="400" y2="560"/>
+    <line x1="180" y1="590" x2="300" y2="590"/>
+  </g>
+
+  <!-- CIRCULOS CONCENTRICOS en el lago (la vuelta al centro) -->
+  <circle cx="300" cy="520" r="35" fill="none" stroke="#C9A961" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="300" cy="520" r="25" fill="none" stroke="#C9A961" stroke-width="1" opacity="0.4"/>
+  <circle cx="300" cy="520" r="15" fill="none" stroke="#C9A961" stroke-width="1" opacity="0.3"/>
+  <circle cx="300" cy="520" r="5" fill="#C9A961" opacity="0.8"/>
+
+  <!-- HEADER -->
+  <text x="300" y="80" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="20" fill="#C9A961" letter-spacing="6">APICUS PARTNERS</text>
+  <line x1="180" y1="98" x2="420" y2="98" stroke="url(#gold)" stroke-width="1.5"/>
+
+  <!-- TITULO -->
+  <text x="300" y="660" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="46" fill="#FFFFFF" letter-spacing="2">EL MAPA</text>
+  <text x="300" y="720" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="46" fill="url(#gold)" letter-spacing="1">DE LA QUIETUD</text>
+
+  <line x1="200" y1="750" x2="400" y2="750" stroke="url(#gold)" stroke-width="2"/>
+
+  <!-- SUBTITULO -->
+  <text x="300" y="785" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8FA895">Meditación: los tipos reales, el menú por estado</text>
+  <text x="300" y="803" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8FA895">y la música que de verdad ayuda</text>
+
+  <!-- PERLA -->
+  <text x="300" y="848" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#C9A961" font-style="italic">Meditar no es dejar de pensar. Es notar que te fuiste y volver</text>
+
+  <!-- PIE -->
+  <text x="300" y="878" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5A7A65">Christian Osvaldo Hillkirk Gane · apicuspartners.com</text>
+</svg>

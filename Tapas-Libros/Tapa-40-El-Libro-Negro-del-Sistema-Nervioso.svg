@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <rect width="600" height="900" fill="#0A0A0A"/>
+  <rect x="22" y="22" width="556" height="856" fill="none" stroke="#C9A961" stroke-width="1" opacity="0.35"/>
+  <text x="300" y="80" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="22" fill="#C9A961" letter-spacing="4">APICUS PARTNERS</text>
+  <line x1="180" y1="100" x2="420" y2="100" stroke="#C9A961" stroke-width="1"/>
+  <!-- Chispa: el tablero — nodos conectados (el sistema nervioso como tablero de control) -->
+  <circle cx="300" cy="180" r="5" fill="#C9A961"/>
+  <circle cx="270" cy="215" r="4" fill="none" stroke="#C9A961" stroke-width="1.5"/>
+  <circle cx="330" cy="215" r="4" fill="none" stroke="#C9A961" stroke-width="1.5"/>
+  <circle cx="245" cy="245" r="3" fill="none" stroke="#C9A961" stroke-width="1.5"/>
+  <circle cx="295" cy="245" r="3" fill="none" stroke="#C9A961" stroke-width="1.5"/>
+  <circle cx="355" cy="245" r="3" fill="none" stroke="#C9A961" stroke-width="1.5"/>
+  <line x1="300" y1="185" x2="272" y2="211" stroke="#C9A961" stroke-width="1"/>
+  <line x1="300" y1="185" x2="328" y2="211" stroke="#C9A961" stroke-width="1"/>
+  <line x1="270" y1="219" x2="247" y2="242" stroke="#C9A961" stroke-width="1"/>
+  <line x1="270" y1="219" x2="293" y2="242" stroke="#C9A961" stroke-width="1"/>
+  <line x1="330" y1="219" x2="353" y2="242" stroke="#C9A961" stroke-width="1"/>
+  <line x1="100" y1="275" x2="500" y2="275" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#C9A961" letter-spacing="6">EL LIBRO NEGRO</text>
+  <text x="300" y="440" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="42" fill="#FFFFFF">DEL SISTEMA</text>
+  <text x="300" y="495" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="42" fill="#C9A961">NERVIOSO</text>
+  <line x1="200" y1="535" x2="400" y2="535" stroke="#C9A961" stroke-width="2"/>
+  <text x="300" y="585" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">El interruptor maestro: adrenalina, activación y los límites</text>
+  <text x="300" y="605" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">reales del cuerpo — el tablero que gobierna todo</text>
+  <text x="300" y="700" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#C9A961" font-style="italic">Vos elegís el camino. El tablero elige con cuánta potencia llegás</text>
+  <line x1="100" y1="790" x2="500" y2="790" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="830" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#C9A961">Christian Osvaldo Hillkirk Gane</text>
+  <text x="300" y="855" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#5A6473">apicuspartners.com · 2026</text>
+</svg>

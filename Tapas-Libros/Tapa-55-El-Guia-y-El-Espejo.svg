@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <rect width="600" height="900" fill="#0A1E3F"/>
+  <text x="300" y="80" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="22" fill="#C9A961" letter-spacing="4">APICUS PARTNERS</text>
+  <line x1="180" y1="100" x2="420" y2="100" stroke="#C9A961" stroke-width="1"/>
+  <circle cx="285" cy="180" r="16" fill="none" stroke="#C9A961" stroke-width="1.8"/><circle cx="315" cy="180" r="16" fill="none" stroke="#C9A961" stroke-width="1.8"/><circle cx="285" cy="180" r="7" fill="none" stroke="#C9A961" stroke-width="1.2"/><circle cx="315" cy="180" r="7" fill="none" stroke="#C9A961" stroke-width="1.2"/><path d="M 262 160 Q 285 148 308 160" fill="none" stroke="#C9A961" stroke-width="1"/><path d="M 292 160 Q 315 148 338 160" fill="none" stroke="#C9A961" stroke-width="1"/>
+  <line x1="100" y1="260" x2="500" y2="260" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="440" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="42" fill="#FFFFFF">EL GUÍA Y</text>
+  <text x="300" y="495" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="42" fill="#C9A961">EL ESPEJO</text>
+  <line x1="200" y1="545" x2="400" y2="545" stroke="#C9A961" stroke-width="2"/>
+  <text x="300" y="595" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">El manual del practicante: Dilts, O'Connor, Gallwey, Whitmore, el y</text>
+  <text x="300" y="615" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">Goldsmith, ontológico hispano todos los maestros del coaching</text>
+  <text x="300" y="700" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#C9A961" font-style="italic">El cliente no escucha primero tus preguntas: escucha tu sistema nervioso. La primera técn...</text>
+  <line x1="100" y1="790" x2="500" y2="790" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="830" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#C9A961">Christian Osvaldo Hillkirk Gane</text>
+  <text x="300" y="855" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#5A6473">apicuspartners.com · 2026</text>
+</svg>

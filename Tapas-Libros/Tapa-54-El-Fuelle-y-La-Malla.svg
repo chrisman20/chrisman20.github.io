@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <rect width="600" height="900" fill="#0A1E3F"/>
+  <text x="300" y="80" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="22" fill="#C9A961" letter-spacing="4">APICUS PARTNERS</text>
+  <line x1="180" y1="100" x2="420" y2="100" stroke="#C9A961" stroke-width="1"/>
+  <!-- Chispa: la malla (retícula de rombos) y el fuelle que la abre -->
+  <g stroke="#C9A961" stroke-width="1" opacity="0.28">
+    <line x1="210" y1="250" x2="300" y2="140"/>
+    <line x1="240" y1="255" x2="330" y2="145"/>
+    <line x1="270" y1="258" x2="360" y2="148"/>
+    <line x1="300" y1="258" x2="390" y2="152"/>
+    <line x1="330" y1="255" x2="415" y2="165"/>
+    <line x1="390" y1="250" x2="300" y2="140"/>
+    <line x1="360" y1="255" x2="270" y2="145"/>
+    <line x1="330" y1="258" x2="240" y2="148"/>
+    <line x1="300" y1="258" x2="210" y2="152"/>
+    <line x1="270" y1="255" x2="185" y2="165"/>
+  </g>
+  <g>
+    <!-- boquillas del fuelle -->
+    <line x1="238" y1="192" x2="222" y2="192" stroke="#C9A961" stroke-width="2.5"/>
+    <line x1="362" y1="192" x2="378" y2="192" stroke="#C9A961" stroke-width="2.5"/>
+    <!-- placas -->
+    <rect x="248" y="155" width="12" height="74" fill="none" stroke="#C9A961" stroke-width="2.5"/>
+    <rect x="340" y="155" width="12" height="74" fill="none" stroke="#C9A961" stroke-width="2.5"/>
+    <!-- pliegues del fuelle -->
+    <polyline points="260,192 272,162 284,222 296,162 308,222 320,162 332,222 340,192" fill="none" stroke="#C9A961" stroke-width="2"/>
+    <line x1="260" y1="192" x2="340" y2="192" stroke="#C9A961" stroke-width="1" opacity="0.6"/>
+  </g>
+  <line x1="100" y1="290" x2="500" y2="290" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="345" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#C9A961" letter-spacing="5">EL ARTE MUNDIAL DE ESTIRAR EL CUERPO</text>
+  <text x="300" y="450" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="48" fill="#FFFFFF">EL FUELLE</text>
+  <text x="300" y="515" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="48" fill="#C9A961">Y LA MALLA</text>
+  <line x1="200" y1="555" x2="400" y2="555" stroke="#C9A961" stroke-width="2"/>
+  <text x="300" y="602" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">Yoga, tai chi, qigong, shiatsu, RPG, FNP, Feldenkrais, Pilates, FST y todas</text>
+  <text x="300" y="622" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">las tecnologías de la flexibilidad — antiguas y nuevas, de todos los países</text>
+  <text x="300" y="710" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#C9A961" font-style="italic">El músculo no se estira: se le negocia al sistema nervioso</text>
+  <line x1="100" y1="780" x2="500" y2="780" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="820" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#C9A961">Christian Osvaldo Hillkirk Gane</text>
+  <text x="300" y="845" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#5A6473">apicuspartners.com · 2026</text>
+</svg>

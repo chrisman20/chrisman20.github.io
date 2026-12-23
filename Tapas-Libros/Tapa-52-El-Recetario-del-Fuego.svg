@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <rect width="600" height="900" fill="#0A1E3F"/>
+  <text x="300" y="80" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="22" fill="#C9A961" letter-spacing="4">APICUS PARTNERS</text>
+  <line x1="180" y1="100" x2="420" y2="100" stroke="#C9A961" stroke-width="1"/>
+  <!-- Chispa: la llama del metabolismo -->
+  <path d="M 300 135 C 285 152, 283 166, 290 180 C 293 186, 297 190, 300 195 C 303 190, 307 186, 310 180 C 317 166, 315 152, 300 135 Z" fill="#C9A961"/>
+  <path d="M 300 158 C 294 168, 294 176, 298 183 C 296 176, 298 170, 300 166 C 302 170, 304 176, 302 183 C 306 176, 306 168, 300 158 Z" fill="#FFFFFF" opacity="0.6"/>
+  <path d="M 262 195 L 338 195 L 338 215 L 262 215 Z" fill="none" stroke="#C9A961" stroke-width="2.5"/>
+  <line x1="100" y1="260" x2="500" y2="260" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#C9A961" letter-spacing="5">LA SALUD NATURAL BAJO EVIDENCIA</text>
+  <text x="300" y="440" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="44" fill="#FFFFFF">EL RECETARIO</text>
+  <text x="300" y="505" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="44" fill="#C9A961">DEL FUEGO</text>
+  <line x1="200" y1="545" x2="400" y2="545" stroke="#C9A961" stroke-width="2"/>
+  <text x="300" y="592" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">Todas las patologías que Frank Suárez trata con su protocolo natural —</text>
+  <text x="300" y="612" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">insulina, candidiasis, hipotiroidismo, diabetes tipo 2, SOP, colesterol y más</text>
+  <text x="300" y="700" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#C9A961" font-style="italic">La glucosa es el humo; la insulina es el fuego. Y la guardia entera miraba el humo</text>
+  <line x1="100" y1="780" x2="500" y2="780" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="820" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#C9A961">Christian Osvaldo Hillkirk Gane</text>
+  <text x="300" y="845" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#5A6473">apicuspartners.com · 2026</text>
+</svg>

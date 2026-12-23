@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <rect width="600" height="900" fill="#0A1E3F"/>
+  <text x="300" y="80" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="22" fill="#C9A961" letter-spacing="4">APICUS PARTNERS</text>
+  <line x1="180" y1="100" x2="420" y2="100" stroke="#C9A961" stroke-width="1"/>
+  <!-- Chispa: la mesa larga con el candelabro (los titanes sentados) -->
+  <line x1="250" y1="175" x2="350" y2="175" stroke="#C9A961" stroke-width="3"/>
+  <line x1="262" y1="175" x2="262" y2="215" stroke="#C9A961" stroke-width="2"/>
+  <line x1="338" y1="175" x2="338" y2="215" stroke="#C9A961" stroke-width="2"/>
+  <line x1="297" y1="160" x2="297" y2="175" stroke="#C9A961" stroke-width="1.5"/>
+  <path d="M 297 160 C 292 152 292 146 297 140 C 302 146 302 152 297 160 Z" fill="#C9A961"/>
+  <line x1="303" y1="158" x2="303" y2="175" stroke="#C9A961" stroke-width="1.5"/>
+  <path d="M 303 158 C 298 150 298 144 303 138 C 308 144 308 150 303 158 Z" fill="#C9A961"/>
+  <circle cx="270" cy="196" r="4" fill="none" stroke="#C9A961" stroke-width="1.2"/>
+  <circle cx="330" cy="196" r="4" fill="none" stroke="#C9A961" stroke-width="1.2"/>
+  <line x1="100" y1="250" x2="500" y2="250" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="420" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="44" fill="#FFFFFF">LA MESA</text>
+  <text x="300" y="475" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="44" fill="#C9A961">DE LOS TITANES</text>
+  <line x1="200" y1="515" x2="400" y2="515" stroke="#C9A961" stroke-width="2"/>
+  <text x="300" y="565" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">Las historias reales de los más ricos y felices del mundo: de Carnegie y Ford</text>
+  <text x="300" y="585" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5A6473">a Musk y Feeney — el método de Napoleón Hill con el veredicto de la evidencia</text>
+  <text x="300" y="680" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#C9A961" font-style="italic">La mesa enseña: no promete</text>
+  <line x1="100" y1="780" x2="500" y2="780" stroke="#C9A961" stroke-width="0.5" opacity="0.5"/>
+  <text x="300" y="820" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#C9A961">Christian Osvaldo Hillkirk Gane</text>
+  <text x="300" y="845" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#5A6473">apicuspartners.com · 2026</text>
+</svg>
