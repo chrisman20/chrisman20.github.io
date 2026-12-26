@@ -144,6 +144,20 @@ body{font-family:Georgia,serif;background:#0a0a0f;color:#e8e4d8;line-height:1.6}
 .qb input::placeholder{color:#5A6473}
 .cc{text-align:center;color:#C9A961;font-family:Arial;font-size:0.72em;letter-spacing:2px;text-transform:uppercase;padding:2px 0 10px}
 .sr0{grid-column:1/-1;text-align:center;color:#8B97A9;font-family:Arial;font-size:0.9em;padding:60px 0;border:1px dashed rgba(201,169,97,0.25);border-radius:12px}
+/* reproductor propio (25/12): play/pausa, -15s/+15s, velocidad, barra arrastrable */
+.apl{background:rgba(255,255,255,0.04);border:1px solid rgba(201,169,97,0.3);border-radius:10px;padding:8px 10px;margin-top:6px}
+.apl-r{display:flex;align-items:center;gap:6px}
+.apl button{background:transparent;border:1px solid rgba(201,169,97,0.45);color:#C9A961;border-radius:8px;padding:6px 9px;font-family:Arial;font-size:0.72em;cursor:pointer;min-width:36px}
+.apl button:hover{background:rgba(201,169,97,0.12)}
+.apl-t{color:#8B97A9;font-family:Arial;font-size:0.68em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.apl-pb{flex:1;height:7px;background:rgba(255,255,255,0.09);border-radius:4px;position:relative;cursor:pointer;touch-action:none;min-width:70px}
+.apl-f{position:absolute;left:0;top:0;bottom:0;background:#C9A961;border-radius:4px;width:0%}
+.agrd{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:16px;text-align:left}
+.ac{background:rgba(255,255,255,0.03);border:1px solid rgba(201,169,97,0.2);border-radius:12px;padding:12px}
+.ac-h{display:flex;gap:10px;align-items:center;cursor:pointer;margin-bottom:8px}
+.ac-h img{width:44px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,0.5)}
+.ac-h .at{color:#e8e4d8;font-size:0.8em;line-height:1.3}
+.ac-h .an{color:#C9A961;font-family:Arial;font-size:0.6em;letter-spacing:1px;display:block;margin-bottom:2px}
 </style>
 </head>
 <body>
@@ -197,6 +211,15 @@ body{font-family:Georgia,serif;background:#0a0a0f;color:#e8e4d8;line-height:1.6}
 <div class="cnt" id="cnt"></div>
 <div class="hoja" id="hoja" onclick="if(event.target===this)hc()"><div class="hj"><button class="hx2" onclick="hc()">&times;</button><div id="hjc"></div></div></div>
 <div class="md"><button class="mx" onclick="cm()">&times;</button><div class="mc" id="mci"></div></div>
+</div>
+
+<!-- v6: seccion audios (25/12): la coleccion para escuchar, con reproductor propio -->
+<div class="sec" id="audios">
+<h3>&#127911; LA COLECCI&Oacute;N EN AUDIO</h3>
+<p>Escuch&aacute; el resumen narrado de cada libro antes de llevarlo, y los adelantos de los audiolibros de voz doble. <strong>Gratis, sin registro.</strong> Un solo audio suena a la vez.</p>
+<p id="acnt" style="font-family:Arial;font-size:0.72em;color:#5A6473;margin-top:-4px"></p>
+<div class="agrd" id="agrd"></div>
+<p style="font-family:Arial;font-size:0.68em;color:#5A6473;margin-top:14px">&#127911; Audiolibro completo (voz doble, cap&iacute;tulo por cap&iacute;tulo): se compra aparte en Hotmart &mdash; los que ya tienen adelanto ac&aacute; arriba lo muestran.</p>
 </div>
 
 <div class="sec">
@@ -343,8 +366,8 @@ var nv=VIS.length>1?('<div style="grid-column:1/-1;position:sticky;top:0;z-index
 var t=l.tapa?'<img class="mt" src="'+l.tapa+'">':'';
 var c=l.contra?'<img class="mct" src="'+l.contra+'">':'';
 var r=l.resumen?'<p class="rs">'+l.resumen+'</p>':'';
-var au=l.audio?('<div class="auro"><audio controls preload="none" src="'+l.audio+'"></audio><a class="audl" href="'+l.audio+'" download>&#11015; DESCARGAR RESUMEN</a></div>'):'';
-var adau=l.adelanto?('<div class="auro"><span class="audl" style="cursor:default">&#127911; ADELANTO DEL AUDIOLIBRO</span><audio controls preload="none" src="'+l.adelanto+'"></audio></div>'):'';
+var au=l.audio?('<div class="auro"><audio data-apl preload="none" src="'+l.audio+'"></audio><a class="audl" href="'+l.audio+'" download>&#11015; DESCARGAR RESUMEN</a></div>'):'';
+var adau=l.adelanto?('<div class="auro"><span class="audl" style="cursor:default">&#127911; ADELANTO DEL AUDIOLIBRO</span><audio data-apl preload="none" src="'+l.adelanto+'"></audio></div>'):'';
 var gt=l.gente?('<div class="mh">CON LA PALABRA DE</div><div class="gente">'+l.gente.split(',').map(function(g){return '<span class="gp">'+g.trim()+'</span>'}).join('')+'</div>'):'';
 var ix=(l.caps&&l.caps.length)?('<div class="mh">&Iacute;NDICE &middot; '+l.caps.length+' CAP&Iacute;TULOS &middot; TOC&Aacute; UNO PARA HOJEARLO</div><ol class="idx">'+l.caps.map(function(cc,ci){var can=l.cd&&l.cd[ci];return '<li'+(can?' class="clk" onclick="hoj('+ci+')"':'')+'>'+cc+(can?' <span class="vf">&#9662;</span>':'')+'</li>'}).join('')+'</ol>'):'';
 var by=l.buy?('<a href="'+l.buy+'" target="_blank" rel="noopener" class="buy">COMPRAR AHORA'+(l.precio?' &middot; USD '+l.precio:'')+' &rarr;</a>'):('<a href="/regalo/?libro='+encodeURIComponent(l.num+' - '+l.titulo)+'" class="buy" style="background:transparent;border:1px solid #C9A961;color:#C9A961">&#128276; AVISARME CUANDO SALGA &rarr;</a>');
@@ -354,6 +377,7 @@ var ad=(!/^M/.test(l.num))?('<div style="margin-top:10px"><a href="adelantos/ADE
 var pg=(l.pag&&l.pag.length)?('<div class="mh">HOJEA POR DENTRO</div>'+l.pag.map(function(p){return '<div class="hoj"><div class="ht">'+p.t+'</div><div class="hx">'+p.x.replace(/\n/g,'<br>')+'</div></div>'}).join('')):'';
 document.getElementById('mci').innerHTML=
 '<div>'+t+c+'</div><div class="mi"><h2>'+l.titulo+'</h2><p class="sb">'+l.subtitulo+'</p><p class="mt2">'+l.n_caps+' capitulos &middot; ~'+(l.palabras/1000).toFixed(0)+'K palabras</p>'+r+au+adau+gt+ix+pg+'<div class="pb"><em>'+String.fromCharCode(8220)+l.perla+String.fromCharCode(8221)+'</em></div><br>'+by+ad+'</div>';
+aplInit(document.getElementById('mci'));
 document.getElementById('mo').classList.add('on');
 document.getElementById('cnt').textContent=(CUR+1)+' / '+VIS.length;
 hc();
@@ -403,7 +427,51 @@ function adminLogin(){var o=document.getElementById('adminOverlay');o.style.disp
 function cerrarAdmin(){document.getElementById('adminOverlay').style.display='none'}
 function verificarAdmin(){var p=document.getElementById('adminPass').value;var h=btoa(unescape(encodeURIComponent(p))).split('').reverse().join('');if(h==='MVlEMTBNYW1hc2lyY2g='){sessionStorage.setItem('apicus_admin','1');mostrarPanel()}else{document.getElementById('adminError').style.display='block';setTimeout(function(){document.getElementById('adminError').style.display='none'},3000)}}
 function mostrarPanel(){document.getElementById('adminLogin').style.display='none';document.getElementById('adminPanel').style.display='block'}
+/* ---- reproductor propio (25/12): play/pausa, -15s/+15s, velocidad, barra arrastrable ---- */
+function aplFmt(s){if(!isFinite(s))return'--:--';s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+function aplInit(scope){
+(scope||document).querySelectorAll('audio[data-apl]').forEach(function(a){
+if(a._apl)return;a._apl=true;
+var w=document.createElement('div');w.className='apl';
+w.innerHTML='<div class="apl-r"><button type="button" class="aplp" aria-label="Reproducir o pausar" title="Play / pausa">&#9654;</button><button type="button" class="aplb" aria-label="Retroceder 15 segundos" title="Retroceder 15s">&minus;15s</button><button type="button" class="aplf" aria-label="Adelantar 15 segundos" title="Adelantar 15s">+15s</button><button type="button" class="aplv" aria-label="Cambiar velocidad" title="Velocidad">1&times;</button><div class="apl-pb"><div class="apl-f"></div></div><span class="apl-t">0:00 / --:--</span></div>';
+a.parentNode.insertBefore(w,a);a.removeAttribute('controls');a.style.display='none';
+var bt=w.querySelector('.aplp'),pb=w.querySelector('.apl-pb'),fl=w.querySelector('.apl-f'),tt=w.querySelector('.apl-t'),vb=w.querySelector('.aplv');
+var vel=[1,1.25,1.5,2],vi=0;
+function toc(){document.querySelectorAll('audio[data-apl]').forEach(function(o){if(o!==a&&!o.paused)o.pause()})}
+bt.onclick=function(){if(a.paused){toc();a.play()}else a.pause()};
+a.addEventListener('play',function(){toc();bt.innerHTML='&#10074;&#10074;'});
+a.addEventListener('pause',function(){bt.innerHTML='&#9654;'});
+a.addEventListener('ended',function(){a.currentTime=0});
+a.addEventListener('loadedmetadata',function(){tt.textContent=aplFmt(a.currentTime)+' / '+aplFmt(a.duration)});
+a.addEventListener('timeupdate',function(){fl.style.width=(a.duration?a.currentTime/a.duration*100:0)+'%';tt.textContent=aplFmt(a.currentTime)+' / '+aplFmt(a.duration)});
+w.querySelector('.aplb').onclick=function(){a.currentTime=Math.max(0,(a.currentTime||0)-15)};
+w.querySelector('.aplf').onclick=function(){if(isFinite(a.duration))a.currentTime=Math.min(a.duration,(a.currentTime||0)+15)};
+vb.onclick=function(){vi=(vi+1)%vel.length;a.playbackRate=vel[vi];vb.textContent=String(vel[vi]).replace('.',',')+'&times;'};
+var drag=false;
+function seek(e){var r=pb.getBoundingClientRect();var x=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width));if(isFinite(a.duration))a.currentTime=x*a.duration}
+pb.addEventListener('pointerdown',function(e){drag=true;pb.setPointerCapture(e.pointerId);seek(e)});
+pb.addEventListener('pointermove',function(e){if(drag)seek(e)});
+pb.addEventListener('pointerup',function(){drag=false});
+pb.addEventListener('pointercancel',function(){drag=false});
+});
+}
+function renderAudios(){
+var g=document.getElementById('agrd');if(!g)return;
+var con=D.filter(function(l){return l.audio||l.adelanto});
+con.sort(function(a,b){var A=a.adelanto?1:0,B=b.adelanto?1:0;if(A!==B)return B-A;return parseInt(a.num)-parseInt(b.num)});
+g.innerHTML=con.map(function(l){var i=D.indexOf(l);
+var t=l.tapa?'<img src="'+l.tapa+'" loading="lazy" alt="Tapa del libro '+l.num+'">':'<div style="width:44px;height:60px;background:#111;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#C9A961;font-family:Georgia">'+l.num+'</div>';
+var et=l.adelanto?' &middot; ADELANTO DEL AUDIOLIBRO':' &middot; RESUMEN NARRADO';
+return '<div class="ac"><div class="ac-h" onclick="op('+i+')" title="Ver el libro">'+t+'<div class="at"><span class="an">LIBRO '+l.num+et+'</span>'+l.titulo+'</div></div>'
++(l.adelanto?'<audio data-apl preload="none" src="'+l.adelanto+'"></audio>':'')
++(l.audio?'<audio data-apl preload="none" src="'+l.audio+'"></audio>':'')
++'</div>'}).join('');
+var na=con.filter(function(l){return l.audio}).length,nd=con.filter(function(l){return l.adelanto}).length;
+document.getElementById('acnt').textContent=na+' resúmenes narrados \u00b7 '+nd+' adelantos de audiolibro \u00b7 de '+D.length+' libros';
+aplInit(g);
+}
 ft(null);
+renderAudios();
 </script>
 </body>
 </html>
