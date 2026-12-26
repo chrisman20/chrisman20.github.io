@@ -425,7 +425,7 @@ if(h){var idx=D.findIndex(function(x){return x.num===h[1]});if(idx>-1){setTimeou
 /* admin panel */
 function adminLogin(){var o=document.getElementById('adminOverlay');o.style.display='block';if(sessionStorage.getItem('apicus_admin')==='1'){mostrarPanel()}}
 function cerrarAdmin(){document.getElementById('adminOverlay').style.display='none'}
-function verificarAdmin(){var p=document.getElementById('adminPass').value;var h=btoa(unescape(encodeURIComponent(p))).split('').reverse().join('');if(h==='MVlEMTBNYW1hc2lyY2g='){sessionStorage.setItem('apicus_admin','1');mostrarPanel()}else{document.getElementById('adminError').style.display='block';setTimeout(function(){document.getElementById('adminError').style.display='none'},3000)}}
+function verificarAdmin(){var p=document.getElementById('adminPass').value;var h=btoa(unescape(encodeURIComponent(p))).split('').reverse().join('');if(h==='=EjMwEjcvRWY0J3bwhXZ'){sessionStorage.setItem('apicus_admin','1');mostrarPanel()}else{document.getElementById('adminError').style.display='block';setTimeout(function(){document.getElementById('adminError').style.display='none'},3000)}}
 function mostrarPanel(){document.getElementById('adminLogin').style.display='none';document.getElementById('adminPanel').style.display='block'}
 /* ---- reproductor propio (25/12): play/pausa, -15s/+15s, velocidad, barra arrastrable ---- */
 function aplFmt(s){if(!isFinite(s))return'--:--';s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
